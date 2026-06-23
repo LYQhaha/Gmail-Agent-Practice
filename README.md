@@ -1,6 +1,6 @@
 ﻿# LangGraph Email Agent
 
-一个用于学习和展示的 AI Email Agent 作品集项目。项目从本地命令行开始，逐步实现 Gmail API、Google OAuth、LangGraph、OpenAI Embedding、Chroma Vector DB、RAG、MCP Server，并可通过 Claude Desktop 这类 MCP 客户端调用。
+一个用于学习的 AI Email Agent 作品集项目。项目从本地命令行开始，逐步实现 Gmail API、Google OAuth、LangGraph、OpenAI Embedding、Chroma Vector DB、RAG、MCP Server，并可通过 Claude Desktop 这类 MCP 客户端调用。
 
 > 这是学习型项目，不是生产级邮件系统。真实部署前需要进一步处理安全、权限、日志、错误恢复和用户数据保护。
 

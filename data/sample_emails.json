@@ -1,0 +1,30 @@
+[
+  {
+    "id": "mock-001",
+    "from": "manager@example.com",
+    "subject": "Quarterly planning: numbers due Friday",
+    "date": "2026-06-05",
+    "snippet": "Please send the final quarterly planning numbers by Friday 5 PM. We need revenue, cost, and hiring assumptions."
+  },
+  {
+    "id": "mock-002",
+    "from": "billing@saas-tool.test",
+    "subject": "Invoice failed: action required",
+    "date": "2026-06-05",
+    "snippet": "Your payment method failed. Please update billing before June 10 to avoid service interruption."
+  },
+  {
+    "id": "mock-003",
+    "from": "newsletter@ai.example",
+    "subject": "This week in AI agents",
+    "date": "2026-06-04",
+    "snippet": "New patterns for tool calling, retrieval, workflow automation, and evals for production agents."
+  },
+  {
+    "id": "mock-004",
+    "from": "friend@example.com",
+    "subject": "Dinner this weekend?",
+    "date": "2026-06-03",
+    "snippet": "Are you free Saturday evening? I found a new place near the station."
+  }
+]

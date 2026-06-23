@@ -1,0 +1,8 @@
+langgraph>=0.2.60
+langchain-openai>=0.2.10
+langchain-chroma>=0.1.4
+python-dotenv>=1.0.1
+google-api-python-client>=2.150.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.1
+mcp>=1.2.0
